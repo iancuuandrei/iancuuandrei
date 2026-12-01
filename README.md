@@ -12,11 +12,12 @@ I work on **world models & ML research**, **autonomous coding agent infrastructu
 ### Projects
 
 <details open>
-<summary><strong>📂 AI / ML &amp; World Models (2)</strong></summary>
+<summary><strong>📂 AI / ML &amp; World Models (3)</strong></summary>
 <br />
 
 | Repository | Description | Stack |
 | --- | --- | --- |
+| [**birkhoff-inkling**](https://github.com/iancuuandrei/birkhoff-inkling) | Looped Transformer with DeepSeek mHC (Triton Sinkhorn), Kimi Block AttnRes, Engram Conditional Memory, Grouped-MM Sparse MoE & Polar Express Muon | Python · PyTorch · Triton |
 | [**fin-jepa**](https://github.com/iancuuandrei/fin-jepa) | Physics-constrained multimodal JEPA world model coupling 2D implied volatility surfaces and order-book liquidity under Dealer Gamma feedback | Python · C++20 · Triton |
 | [**sparse-fin-jepa**](https://github.com/iancuuandrei/sparse-fin-jepa) | Empirical study comparing matched dense Gaussian vs. sparse rectified-Gaussian JEPAs on intraday market dynamics | Python |
 
