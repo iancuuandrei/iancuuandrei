@@ -11,9 +11,9 @@
 
 * 🔬 Research focus: **ML architectures** and **world models** — with side trips into formal verification (Lean 4) and low-level numerical / SIMD systems.
 
-* 🏆 **1st in Cluj / 7th worldwide** at Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one)); upstream Cypher planner & execution PRs in [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) (merged in `2026.10`).
+* 🏆 **1st in Romania / 3rd in Europe** at CASSINI Hackathon · **1st in Cluj / 7th worldwide** at Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one)) · **2nd locally / Global Nominee** at NASA Space Apps 2026 ([ignis](https://github.com/iancuuandrei/ignis)).
 
-* 💻 Building autonomous coding-agent infrastructure ([Fabric](https://github.com/iancuuandrei/Fabric)) and local-first graph security tooling ([Shear](https://github.com/iancuuandrei/Shear)).
+* 💻 Building autonomous coding-agent infrastructure ([Fabric](https://github.com/iancuuandrei/Fabric)), local-first graph security tooling ([Shear](https://github.com/iancuuandrei/Shear)), and upstream Cypher planner & execution PRs in [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) (merged in `2026.10`).
 
 <br/>
 
@@ -143,7 +143,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/iancuuandrei/ignis"><strong>ignis</strong></a><br/><sub><em>NASA Space Apps 2026</em></sub></td>
+    <td align="center"><a href="https://github.com/iancuuandrei/ignis"><strong>ignis</strong></a><br/><sub><em>NASA Space Apps 2026 · 2nd local, Global Nominee</em></sub></td>
     <td>Research workspace, MCP harness &amp; weight-space-programmed forecasting for NASA's 19 ISS combustion investigations</td>
     <td align="center">
       <img src="assets/badges/rust.svg" alt="Rust" />
