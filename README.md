@@ -9,7 +9,7 @@
 
 * 🎓 2nd-year CS student at **Babeș-Bolyai University (UBB)**, Cluj-Napoca.
 
-* 🔬 Research focus: **formal verification (Lean 4)**, **ML architectures & world models**, and **high-performance numerical / SIMD systems**.
+* 🔬 Research focus: **ML architectures** and **world models** — with side trips into formal verification (Lean 4) and low-level numerical / SIMD systems.
 
 * 🏆 **1st in Cluj / 7th worldwide** at Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one)); upstream Cypher planner & execution PRs in [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) (merged in `2026.10`).
 
@@ -18,43 +18,6 @@
 <br/>
 
 <div align="center">
-
-<table>
-  <tr><th colspan="3">Research — Formal Verification &amp; Scientific Computing</th></tr>
-  <tr><th width="25%">Title</th><th width="45%">Summary</th><th width="30%">Tech / Links</th></tr>
-  <tr>
-    <td align="center"><a href="https://github.com/iancuuandrei/pep-rk-order7-8"><strong>pep-rk-order7-8</strong></a></td>
-    <td>Explicit order 7 &amp; 8 pseudo-energy-preserving RK methods with 18 Lean 4 Krawczyk certificates (<code>0 sorry</code>) &amp; <code>BSeries.jl</code> verification</td>
-    <td align="center">
-      <a href="https://github.com/iancuuandrei/pep-rk-order7-8/blob/main/paper/pep_order7_8.pdf"><img src="assets/badges/paper.svg" alt="Paper" /></a>
-      <img src="assets/badges/lean4.svg" alt="Lean 4" />
-      <img src="assets/badges/julia.svg" alt="Julia" />
-      <img src="assets/badges/rust.svg" alt="Rust" />
-      <img src="assets/badges/cpp20.svg" alt="C++20" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/iancuuandrei/zen5-verified-codecs"><strong>zen5-verified-codecs</strong></a></td>
-    <td>Three Lean 4 formally verified lossless compression formats (<code>0 sorry</code>) with AMD Zen 5 AVX-512 / GFNI / VBMI2 codecs</td>
-    <td align="center">
-      <img src="assets/badges/lean4.svg" alt="Lean 4" />
-      <img src="assets/badges/cpp20.svg" alt="C++20" />
-      <img src="assets/badges/avx512.svg" alt="AVX-512" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/iancuuandrei/hill-or-jump"><strong>hill-or-jump</strong></a></td>
-    <td>Nonlocal barrier crossing vs. persistent landscape reshaping in learned-energy planning (34 Lean 4 theorems, <code>0 sorry</code>)</td>
-    <td align="center">
-      <img src="assets/badges/pytorch.svg" alt="PyTorch" />
-      <img src="assets/badges/cuda.svg" alt="CUDA" />
-      <img src="assets/badges/cpp20.svg" alt="C++20" />
-      <img src="assets/badges/lean4.svg" alt="Lean 4" />
-    </td>
-  </tr>
-</table>
-
-<br/>
 
 <table>
   <tr><th colspan="3">Research — Machine Learning &amp; World Models</th></tr>
@@ -87,11 +50,48 @@
     </td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/iancuuandrei/hill-or-jump"><strong>hill-or-jump</strong></a></td>
+    <td>Nonlocal barrier crossing vs. persistent landscape reshaping in learned-energy planning (34 Lean 4 theorems, <code>0 sorry</code>)</td>
+    <td align="center">
+      <img src="assets/badges/pytorch.svg" alt="PyTorch" />
+      <img src="assets/badges/cuda.svg" alt="CUDA" />
+      <img src="assets/badges/cpp20.svg" alt="C++20" />
+      <img src="assets/badges/lean4.svg" alt="Lean 4" />
+    </td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/iancuuandrei/e-audit"><strong>e-audit</strong></a></td>
     <td>Server-native counterfactual epistemic auditing for covert wallhack &amp; side-channel detection via copula e-values</td>
     <td align="center">
       <img src="assets/badges/pytorch.svg" alt="PyTorch" />
       <img src="assets/badges/cpp20.svg" alt="C++20" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table>
+  <tr><th colspan="3">Research — Formal Verification &amp; Systems</th></tr>
+  <tr><th width="25%">Title</th><th width="45%">Summary</th><th width="30%">Tech / Links</th></tr>
+  <tr>
+    <td align="center"><a href="https://github.com/iancuuandrei/pep-rk-order7-8"><strong>pep-rk-order7-8</strong></a></td>
+    <td>Explicit order 7 &amp; 8 pseudo-energy-preserving RK methods with 18 Lean 4 Krawczyk certificates (<code>0 sorry</code>) &amp; <code>BSeries.jl</code> verification</td>
+    <td align="center">
+      <a href="https://github.com/iancuuandrei/pep-rk-order7-8/blob/main/paper/pep_order7_8.pdf"><img src="assets/badges/paper.svg" alt="Paper" /></a>
+      <img src="assets/badges/lean4.svg" alt="Lean 4" />
+      <img src="assets/badges/julia.svg" alt="Julia" />
+      <img src="assets/badges/rust.svg" alt="Rust" />
+      <img src="assets/badges/cpp20.svg" alt="C++20" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/iancuuandrei/zen5-verified-codecs"><strong>zen5-verified-codecs</strong></a></td>
+    <td>Three Lean 4 formally verified lossless compression formats (<code>0 sorry</code>) with AMD Zen 5 AVX-512 / GFNI / VBMI2 codecs</td>
+    <td align="center">
+      <img src="assets/badges/lean4.svg" alt="Lean 4" />
+      <img src="assets/badges/cpp20.svg" alt="C++20" />
+      <img src="assets/badges/avx512.svg" alt="AVX-512" />
     </td>
   </tr>
 </table>
