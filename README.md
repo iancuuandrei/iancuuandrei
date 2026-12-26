@@ -12,7 +12,7 @@
 * 🔬 Research focus: **ML architectures** and **world models**, with side trips into Lean 4 and SIMD systems.
 
 * 🏆 Competitions & hackathons:
-  * **1st in Romania · 3rd in Europe** — CASSINI Hackathon
+  * **1st in Romania · 3rd in Europe** — 12th CASSINI Hackathon
   * **1st in Cluj · 7th worldwide** — Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one))
   * **2nd locally · Global Nominee** — NASA Space Apps 2026 ([ignis](https://github.com/iancuuandrei/ignis))
 
