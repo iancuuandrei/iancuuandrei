@@ -9,11 +9,14 @@
 
 * 🎓 2nd-year CS student at **Babeș-Bolyai University (UBB)**, Cluj-Napoca.
 
-* 🔬 Research focus: **ML architectures** and **world models** — with side trips into formal verification (Lean 4) and low-level numerical / SIMD systems.
+* 🔬 Research focus: **ML architectures** and **world models**, with side trips into Lean 4 and SIMD systems.
 
-* 🏆 **1st in Romania / 3rd in Europe** at CASSINI Hackathon · **1st in Cluj / 7th worldwide** at Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one)) · **2nd locally / Global Nominee** at NASA Space Apps 2026 ([ignis](https://github.com/iancuuandrei/ignis)).
+* 🏆 Competitions & hackathons:
+  * **1st in Romania · 3rd in Europe** — CASSINI Hackathon
+  * **1st in Cluj · 7th worldwide** — Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one))
+  * **2nd locally · Global Nominee** — NASA Space Apps 2026 ([ignis](https://github.com/iancuuandrei/ignis))
 
-* 💻 Building autonomous coding-agent infrastructure ([Fabric](https://github.com/iancuuandrei/Fabric)), local-first graph security tooling ([Shear](https://github.com/iancuuandrei/Shear)), and upstream Cypher planner & execution PRs in [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) (merged in `2026.10`).
+* 💻 Building coding-agent infrastructure ([Fabric](https://github.com/iancuuandrei/Fabric)), graph security tooling ([Shear](https://github.com/iancuuandrei/Shear)), and [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) engine PRs.
 
 <br/>
 
