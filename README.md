@@ -2,18 +2,20 @@
 <p align="center">
   CS @ UBB Cluj-Napoca
   <br/><br/>
-  <a href="https://www.linkedin.com/in/andrei-iancu-294297389/">
-    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
-  </a>
-  <a href="mailto:andrei.iancu111@gmail.com">
-    <img src="assets/badges/email.svg" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/andrei-iancu-294297389/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>&nbsp;<a href="mailto:andrei.iancu111@gmail.com"><img src="assets/badges/email.svg" alt="Email" /></a>
 </p>
 
+<br/>
+
 * 🎓 2nd-year CS student at **Babeș-Bolyai University (UBB)**, Cluj-Napoca.
+
 * 🔬 Research focus: **formal verification (Lean 4)**, **ML architectures & world models**, and **high-performance numerical / SIMD systems**.
+
 * 🏆 **1st in Cluj / 7th worldwide** at Cloudflight Coding Contest 2026 ([ccc-colony-one](https://github.com/iancuuandrei/ccc-colony-one)); upstream Cypher planner & execution PRs in [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) (merged in `2026.10`).
+
 * 💻 Building autonomous coding-agent infrastructure ([Fabric](https://github.com/iancuuandrei/Fabric)) and local-first graph security tooling ([Shear](https://github.com/iancuuandrei/Shear)).
+
+<br/>
 
 <div align="center">
 
