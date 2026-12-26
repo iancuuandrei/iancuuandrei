@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="22" viewBox="0 0 69 22" role="img" aria-label="WASM">
+  <rect x="0.5" y="0.5" width="68" height="21" rx="3" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <svg x="7" y="4.0" width="14" height="14" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet"><path fill="#654ff0" d="M.223.222v127.555h127.555V.222H78.594c.014.227.036.455.036.686 0 8.08-6.55 14.626-14.63 14.626-8.078 0-14.625-6.546-14.625-14.626 0-.231.022-.459.031-.686zm29.595 68.746h8.445l5.782 30.738h.107l6.968-30.738h7.908l6.265 31.119h.106l6.597-31.119h8.284l-10.765 45.156H61.12l-6.213-30.738H54.8l-6.7 30.738h-8.557zm59.994 0h13.334l13.284 45.156h-8.77l-2.879-10.051H89.59l-2.212 10.05h-8.5ZM94.895 80.1l-3.684 16.57h11.473L98.448 80.1Z"/></svg>
+  <text x="27" y="14.8" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">WASM</text>
+</svg>
