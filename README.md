@@ -1,6 +1,6 @@
+<h2 align="center">Iancu Andrei-Anton</h2>
 <p align="center">
-  <strong><font size="5">Iancu Andrei-Anton</font></strong><br/>
-  <sub>CS @ UBB Cluj-Napoca — ML Research, Formal Verification &amp; Systems</sub>
+  CS @ UBB Cluj-Napoca — ML Research, Formal Verification &amp; Systems
   <br/><br/>
   <a href="mailto:andrei.iancu111@gmail.com">
     <img src="https://img.shields.io/badge/Email-andrei.iancu111%40gmail.com-black?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
