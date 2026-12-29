@@ -56,6 +56,7 @@
     <td align="center"><a href="https://github.com/iancuuandrei/hill-or-jump"><strong>hill-or-jump</strong></a></td>
     <td>Nonlocal barrier crossing vs. persistent landscape reshaping in learned-energy planning (34 Lean 4 theorems, <code>0 sorry</code>)</td>
     <td align="center">
+      <a href="https://github.com/iancuuandrei/hill-or-jump/blob/main/paper/main.pdf"><img src="assets/badges/paper.svg" alt="Paper" /></a>
       <img src="assets/badges/pytorch.svg" alt="PyTorch" />
       <img src="assets/badges/cuda.svg" alt="CUDA" />
       <img src="assets/badges/cpp20.svg" alt="C++20" />
@@ -154,5 +155,9 @@
     </td>
   </tr>
 </table>
+
+<br/>
+
+<p><sub>Full navigation hubs: <a href="https://github.com/iancuuandrei/personal-projects"><strong>personal-projects</strong></a> &middot; <a href="https://github.com/iancuuandrei/hackathons"><strong>hackathons</strong></a></sub></p>
 
 </div>
