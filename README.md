@@ -6,10 +6,6 @@ I spend a fair bit of my free time reading papers and trying out ideas
 that come up along the way. I'm particularly interested in world models,
 transformer architectures and reasoning.
 
-Lately, I've been thinking about how models explore information. For
-instance, if a model finds something interesting in a document, could it
-use that information to decide where to look next, entirely in latent space?
-
 I also have a soft spot for low-level programming and mathematics.
 Occasionally, those two interests meet in a Lean proof and a very
 hardware-specific C++ implementation.
