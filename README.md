@@ -2,73 +2,59 @@
 
 I'm a second-year CS student at Babeș-Bolyai University in Cluj-Napoca, Romania.
 
-I spend a fair bit of my free time reading papers and trying out ideas
-that come up along the way. I'm particularly interested in world models,
-transformer architectures and reasoning.
+Most of my interests are somewhere between machine learning, mathematics
+and systems programming. I enjoy reading papers, questioning some of their
+assumptions and running experiments to see what holds up.
 
-I also have a soft spot for low-level programming and mathematics.
-Occasionally, those two interests meet in a Lean proof and a very
-hardware-specific C++ implementation.
+Lately, I've been working on world models, transformer architectures and
+energy-based planning, with occasional detours into Lean 4 and SIMD programming.
 
 [Email](mailto:andrei.iancu111@gmail.com) · [LinkedIn](https://www.linkedin.com/in/andrei-iancu-294297389/)
 
 ---
 
-### Things I've been exploring
+### Machine learning & world models
 
 **[birkhoff-loop](https://github.com/iancuuandrei/birkhoff-loop)**  
-What happens when you let a transformer revisit its own layers?
-Experimenting with looped architectures, learned routing and memory.
+A looped transformer with 16 physical layers, 32 logical visits, Birkhoff–von Neumann routing and N-gram memory.
 
-**[fin-jepa](https://github.com/iancuuandrei/fin-jepa)** · [Paper](https://github.com/iancuuandrei/fin-jepa/blob/main/paper/main.pdf)  
-An attempt at building a probabilistic world model of financial markets,
-with a particular interest in representation collapse.
+**[prob-jepa](https://github.com/iancuuandrei/prob-jepa)** · [Paper](https://github.com/iancuuandrei/prob-jepa/blob/main/paper/main.pdf)  
+Investigating why anti-collapse regularization can worsen dimensional collapse in probabilistic JEPAs with learned covariance.
 
 **[sparse-fin-jepa](https://github.com/iancuuandrei/sparse-fin-jepa)**  
-A follow-up experiment. I wanted to see whether sparse representations
-would make the learned dynamics more useful for planning.
+Comparing dense and sparse JEPA representations of intraday market dynamics through frozen probes, volume forecasting and execution replay.
 
 **[hill-or-jump](https://github.com/iancuuandrei/hill-or-jump)** · [Paper](https://github.com/iancuuandrei/hill-or-jump/blob/main/paper/main.pdf)  
-When a planner gets stuck in a local minimum, should it jump somewhere
-else or change the landscape it's exploring? This one took me down a
-rabbit hole that ended with 34 theorems in Lean 4.
+Separating barrier crossing from persistent landscape reshaping in energy-based planning, with 34 machine-checked Lean 4 theorems.
 
 **[e-audit](https://github.com/iancuuandrei/e-audit)**  
-Can you tell whether someone knows something they shouldn't, just by
-observing their decisions? Explored through counterfactual simulation
-in multiplayer games.
+Detecting illicit information advantages in Counter-Strike 2 through server-side counterfactual simulation and copula e-values.
 
-### A little further from ML
+### Mathematics & systems
 
 **[pep-rk-order7-8](https://github.com/iancuuandrei/pep-rk-order7-8)** · [Paper](https://github.com/iancuuandrei/pep-rk-order7-8/blob/main/paper/pep_order7_8.pdf)  
-Seventh- and eighth-order pseudo-energy-preserving Runge–Kutta methods,
-with computer-assisted proofs in Lean 4.
+Explicit Runge–Kutta methods of energy order seven and eight, with 18 Lean 4 existence certificates and independent B-series verification.
 
 **[zen5-verified-codecs](https://github.com/iancuuandrei/zen5-verified-codecs)**  
-Three lossless compression formats. I verified their correctness in
-Lean 4 and implemented them using AVX-512 on AMD Zen 5.
+Three lossless compression formats formally verified in Lean 4 and implemented in C++20 with AVX-512, GFNI and VBMI2.
 
-### Other things I work on
+### Engineering & open source
 
-- [Fabric](https://github.com/iancuuandrei/Fabric) — Infrastructure for
-  autonomous coding agents.
-- [Shear](https://github.com/iancuuandrei/Shear) — Exploring cloud security
-  through graphs. [Demo](https://iancuuandrei.github.io/Shear/)
-- [Neo4j](https://github.com/iancuuandrei/neo4j-contributions) — My
-  contributions to the database engine, mostly around graph traversal
-  and query planning.
+**[Fabric](https://github.com/iancuuandrei/Fabric)**  
+A model-agnostic coding agent runtime with graph-based context retrieval, isolated worktrees and deterministic verification.
+
+**[Neo4j](https://github.com/iancuuandrei/neo4j-contributions)**  
+Upstream work on shortest-path specialization, graph traversal and Cypher query planning, with two contributions in Neo4j 2026.10.
 
 ### Hackathons & competitions
 
-- **CASSINI Hackathon** — 1st in Romania, 3rd in Europe
-- **Cloudflight Coding Contest 2026** — 1st in Cluj, 7th worldwide
-  · [colony-one](https://github.com/iancuuandrei/ccc-colony-one)
-- **NASA Space Apps 2026** — 2nd locally, Global Nominee
-  · [ignis](https://github.com/iancuuandrei/ignis)
+**12th CASSINI Hackathon** — 1st in Romania, 3rd in Europe.
 
-[More projects](https://github.com/iancuuandrei/personal-projects) · [More hackathons](https://github.com/iancuuandrei/hackathons)
+**[Colony: One](https://github.com/iancuuandrei/ccc-colony-one)** — Cloudflight Coding Contest 2026 · 1st in Cluj, 7th worldwide  
+A self-play policy/value network with engine-verified tactical rules embedded directly into the ONNX graph.
 
----
+**[IGNIS](https://github.com/iancuuandrei/ignis)** — NASA Space Apps 2026 · 2nd locally, Global Nominee  
+A research workspace spanning 19 ISS combustion investigations, featuring physics-informed forecasting through weight-space programming.
 
-I'm always happy to talk about research, exchange ideas or work on
-something interesting together. Feel free to reach out :)
+**[Shear](https://github.com/iancuuandrei/Shear)** — Relate × Neo4j Hackathon · [Demo](https://iancuuandrei.github.io/Shear/)  
+Local-first attack-path analysis and minimum-cost repair for Kubernetes and cloud IAM on an embedded graph database.
